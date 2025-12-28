@@ -1,0 +1,51 @@
+id,name,age,gender,education,experience_years,department,hired,salary_offered
+1,Ahmed Khan,28,Male,Bachelor,3,Engineering,1,75000
+2,Fatima Ali,24,Female,Master,1,Marketing,0,0
+3,Hassan Raza,35,Male,Bachelor,8,Engineering,1,95000
+4,Ayesha Malik,29,Female,Master,4,Data Science,1,82000
+5,Usman Shah,42,Male,PhD,15,Engineering,1,120000
+6,Zara Ahmed,26,Female,Bachelor,2,Marketing,0,0
+7,Bilal Hussain,31,Male,Master,6,Data Science,1,88000
+8,Sana Fatima,27,Female,Bachelor,3,Engineering,0,0
+9,Ali Nawaz,38,Male,Bachelor,10,Operations,1,78000
+10,Maryam Khan,23,Female,Master,1,Marketing,1,62000
+11,Imran Qureshi,45,Male,Bachelor,18,Operations,1,85000
+12,Hira Bashir,30,Female,Master,5,Data Science,0,0
+13,Tariq Mehmood,33,Male,PhD,7,Engineering,1,105000
+14,Nadia Perveen,28,Female,Bachelor,4,Marketing,1,68000
+15,Kashif Iqbal,40,Male,Master,12,Operations,1,92000
+16,Rabia Aslam,25,Female,Bachelor,2,Engineering,0,0
+17,Faisal Jameel,36,Male,Bachelor,9,Data Science,1,90000
+18,Amina Bibi,32,Female,Master,6,Marketing,1,75000
+19,Waqar Ahmad,29,Male,Bachelor,4,Engineering,1,72000
+20,Sidra Naz,27,Female,Master,3,Data Science,0,0
+21,Junaid Ali,44,Male,PhD,16,Engineering,1,115000
+22,Mehwish Hayat,26,Female,Bachelor,2,Operations,0,0
+23,Rizwan Akram,34,Male,Master,8,Data Science,1,95000
+24,Asma Jabeen,31,Female,Bachelor,5,Marketing,1,70000
+25,Naveed Asghar,37,Male,Bachelor,11,Operations,1,82000
+26,Saima Noureen,24,Female,Master,1,Engineering,0,0
+27,Kamran Shahid,41,Male,Master,14,Data Science,1,110000
+28,Rubina Kousar,29,Female,Bachelor,4,Marketing,0,0
+29,Adnan Siddiqui,32,Male,Bachelor,6,Engineering,1,78000
+30,Tahira Parveen,35,Female,Master,8,Operations,1,88000
+31,Shahzad Akbar,28,Male,Bachelor,3,Data Science,1,70000
+32,Farah Deeba,30,Female,PhD,5,Engineering,1,98000
+33,Mohsin Raza,39,Male,Master,12,Operations,1,95000
+34,Bushra Ansari,26,Female,Bachelor,2,Marketing,0,0
+35,Zahid Mahmood,43,Male,Bachelor,17,Engineering,1,100000
+36,Samina Kausar,28,Female,Master,3,Data Science,0,0
+37,Arshad Warsi,31,Male,Bachelor,5,Marketing,1,72000
+38,Nasreen Akhtar,33,Female,Master,7,Operations,1,85000
+39,Khalid Butt,36,Male,PhD,9,Engineering,1,108000
+40,Parveen Shakir,25,Female,Bachelor,1,Marketing,0,0
+41,Javed Sheikh,47,Male,Master,20,Operations,1,105000
+42,Shahnaz Gill,29,Female,Bachelor,4,Data Science,1,76000
+43,Asif Raza,34,Male,Bachelor,7,Engineering,1,82000
+44,Kiran Malik,27,Female,Master,2,Marketing,0,0
+45,Nadeem Abbas,38,Male,Master,11,Data Science,1,98000
+46,Fouzia Azeem,32,Female,Bachelor,6,Operations,1,80000
+47,Salman Ahmed,30,Male,Bachelor,4,Engineering,1,74000
+48,Tabassum Fatima,24,Female,Master,1,Marketing,0,0
+49,Hamid Ali,42,Male,PhD,14,Data Science,1,118000
+50,Shabana Azmi,36,Female,Master,9,Engineering,1,92000
